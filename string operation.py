@@ -1,0 +1,10 @@
+s = "python"
+print(s[0])
+print(s[::-1])
+print(len(s))
+print(s.upper())
+print(s.lower())
+print(s.strip())
+print(s.split())
+print(s.replace("p","j"))
+print(s.find("t"))
